@@ -1,0 +1,55 @@
+{
+  "name": "dsh-scidraw-ai",
+  "version": "0.1.1-dsh.1",
+  "description": "DeepSeek Harness port of SciDraw AI: OAuth MCP tools and four skills for scientific figures, data charts and editable exports.",
+  "author": "wwlswj",
+  "homepage": "https://github.com/wwlswj/dsh-scidraw-ai#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wwlswj/dsh-scidraw-ai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wwlswj/dsh-scidraw-ai/issues"
+  },
+  "icon": "assets/icon.png",
+  "type": "module",
+  "main": "host.js",
+  "exports": {
+    ".": "./host.js",
+    "./package.json": "./package.json",
+    "./icon": "./assets/icon.png",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "cordis.patch.yml",
+    "skills/**",
+    "assets/icon.png",
+    "assets/screenshot-1.png",
+    "screenshots.json",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.5 <1.0.0",
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "scidraw",
+    "scientific-figures",
+    "charts",
+    "mcp",
+    "oauth"
+  ],
+  "license": "MIT"
+}

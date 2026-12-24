@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SciDraw AI · 科研绘图",
+    "description": "通过 SciDraw AI 的 OAuth MCP 工具与内置技能，绘制论文插图、数据图表并导出可编辑的 SVG、PPTX、PNG、PDF 或 TIFF。",
+    "detail": "docs/DETAIL.md"
+  }
+}

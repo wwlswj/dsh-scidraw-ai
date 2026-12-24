@@ -1,0 +1,4 @@
+- insert:
+    - id: scidraw-ai
+      name: dsh-scidraw-ai
+      config: {}
